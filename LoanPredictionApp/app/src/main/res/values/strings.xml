@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">LoanPredictionApp</string>
+    <!-- Form -->
+    <string name="form_title">Loan checker</string>
+    <string name="section_personal">Personal</string>
+    <string name="section_financial">Financial</string>
+    <string name="section_assets">Assets</string>
+
+    <string name="label_dependents">Dependents</string>
+    <string name="label_education">Education</string>
+    <string name="education_graduate">Graduate</string>
+    <string name="education_not_graduate">Not graduate</string>
+    <string name="label_self_employed">Self-employed</string>
+    <string name="label_income">Annual income (₹)</string>
+    <string name="label_loan_amount">Loan amount (₹)</string>
+    <!-- Unit intentionally omitted until the product owner confirms it (PRD open question 1). -->
+    <string name="label_loan_term">Loan term</string>
+    <string name="label_cibil">CIBIL score</string>
+    <string name="label_residential">Residential assets (₹)</string>
+    <string name="label_commercial">Commercial assets (₹)</string>
+    <string name="label_luxury">Luxury assets (₹)</string>
+    <string name="label_bank">Bank assets (₹)</string>
+
+    <string name="noun_income">an annual income</string>
+    <string name="noun_loan_amount">a loan amount</string>
+    <string name="noun_residential">the residential assets value</string>
+    <string name="noun_commercial">the commercial assets value</string>
+    <string name="noun_luxury">the luxury assets value</string>
+    <string name="noun_bank">the bank assets value</string>
+
+    <string name="error_required">Enter %1$s</string>
+    <string name="error_not_positive">Must be greater than 0</string>
+    <string name="error_too_large">Can\'t be more than ₹%1$s</string>
+
+    <string name="action_check">Check eligibility</string>
+
+    <!-- States -->
+    <string name="error_network">Can\'t reach the server. Check your Wi-Fi and try again.</string>
+    <string name="error_server">Something went wrong. Try again.</string>
+
+    <!-- Result -->
+    <string name="result_title">Result</string>
+    <string name="result_approved">Likely approved</string>
+    <string name="result_rejected">Likely rejected</string>
+    <string name="result_probability_label">Approval probability</string>
+    <string name="result_disclaimer">This is a model estimate, not a bank decision.</string>
+    <string name="result_explanation">CIBIL score is the main factor in this model.</string>
+    <string name="action_edit">Edit details</string>
+    <string name="cd_back">Back</string>
+</resources>
