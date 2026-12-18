@@ -6,7 +6,7 @@ An end-to-end machine learning project: a Logistic Regression model predicts whe
 Android app  --JSON over HTTP-->  FastAPI  -->  scaler + Logistic Regression  -->  Approved / Rejected + probability
 ```
 
-![Roadmap](docs/personal_loan_approval_predictor_roadmap.png)
+![Roadmap](personal_loan_approval_predictor_roadmap.png)
 
 ## Screenshots
 
