@@ -10,7 +10,11 @@ Android app  --JSON over HTTP-->  FastAPI  -->  scaler + Logistic Regression  --
 
 ## Screenshots
 
-<!-- Add two screenshots of the app here, for example docs/form.png and docs/result.png -->
+<p align="center">
+  <img src="Screenshot_2026-11-24-12-36-09-51_4efa0658da583e22e5f70af241dc2201.jpg" width="200">
+  &nbsp;&nbsp;&nbsp;
+  <img src="Screenshot_2026-11-24-12-36-33-18_4efa0658da583e22e5f70af241dc2201.jpg" width="200">
+</p>
 
 ## Repository layout
 
